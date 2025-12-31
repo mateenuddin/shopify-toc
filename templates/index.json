@@ -1,0 +1,553 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "slide-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/home_decor.png",
+            "image_link": "",
+            "color_overlay_bg": "#ffffff",
+            "overlay_opacity": 80,
+            "color_overlay_text": "#333333",
+            "text_alignment": "center",
+            "overlay_position_x": 50,
+            "overlay_position_y": 70,
+            "overlay_title": "",
+            "enlarge_title": false,
+            "overlay_title_width": 100,
+            "styled_words": "",
+            "words_style": "stencil",
+            "highlight_words_top": 10,
+            "highlight_color": "#ffffff",
+            "styled_word_color": "#b5e0fa",
+            "overlay_text": "",
+            "enlarge_text": false,
+            "overlay_url_text_1": "",
+            "overlay_url_1": "",
+            "overlay_url_text_2": "",
+            "overlay_url_2": "",
+            "overlay_url_style": "button_1",
+            "color_label_background": "#ffffff",
+            "color_label_text": "#333333",
+            "show_chevron": true,
+            "product_id_1": "",
+            "chevron_position_1": "right",
+            "label_position_x_1": 20,
+            "label_position_y_1": 30,
+            "product_id_2": "",
+            "chevron_position_2": "right",
+            "label_position_x_2": 80,
+            "label_position_y_2": 50
+          }
+        },
+        "slide-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Mainslide-kids.png",
+            "image_link": "",
+            "color_overlay_bg": "#ffffff",
+            "overlay_opacity": 80,
+            "color_overlay_text": "#333333",
+            "text_alignment": "center",
+            "overlay_position_x": 50,
+            "overlay_position_y": 70,
+            "overlay_title": "",
+            "enlarge_title": false,
+            "overlay_title_width": 100,
+            "styled_words": "",
+            "words_style": "stencil",
+            "highlight_words_top": 10,
+            "highlight_color": "#ffffff",
+            "styled_word_color": "#b5e0fa",
+            "overlay_text": "",
+            "enlarge_text": false,
+            "overlay_url_text_1": "",
+            "overlay_url_1": "",
+            "overlay_url_text_2": "",
+            "overlay_url_2": "",
+            "overlay_url_style": "button_1",
+            "color_label_background": "#ffffff",
+            "color_label_text": "#333333",
+            "show_chevron": true,
+            "product_id_1": "",
+            "chevron_position_1": "right",
+            "label_position_x_1": 20,
+            "label_position_y_1": 30,
+            "product_id_2": "",
+            "chevron_position_2": "right",
+            "label_position_x_2": 80,
+            "label_position_y_2": 50
+          }
+        }
+      },
+      "block_order": [
+        "slide-0",
+        "slide-1"
+      ],
+      "settings": {
+        "height": "adapt",
+        "height_desktop": 600,
+        "height_mobile": 500,
+        "mobile_text_below": true,
+        "slide_transition": "fade",
+        "slideshow_autoplay": true,
+        "slideshow_autoplay_speed": 6
+      }
+    },
+    "multi_column_JEXDNY": {
+      "type": "multi-column",
+      "blocks": {
+        "text_block_BkFRxf": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_width": 100,
+            "enable_icon": true,
+            "icon": "truck",
+            "icon_size": 48,
+            "icon_color": "#000000",
+            "title": "All India Delivery",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "enlarge_title": false,
+            "enlarge_text": false
+          }
+        },
+        "text_block_wRgHFy": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_width": 100,
+            "enable_icon": true,
+            "icon": "shrub",
+            "icon_size": 48,
+            "icon_color": "",
+            "title": "Hand crafted",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "enlarge_title": false,
+            "enlarge_text": false
+          }
+        },
+        "text_block_Yncpkd": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_width": 100,
+            "enable_icon": true,
+            "icon": "gift",
+            "icon_size": 48,
+            "icon_color": "",
+            "title": "Gifts Packs",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "enlarge_title": false,
+            "enlarge_text": false
+          }
+        },
+        "text_block_pQHRUQ": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_width": 100,
+            "enable_icon": true,
+            "icon": "user",
+            "icon_size": 48,
+            "icon_color": "",
+            "title": "24/7 Support",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "enlarge_title": false,
+            "enlarge_text": false
+          }
+        }
+      },
+      "block_order": [
+        "text_block_BkFRxf",
+        "text_block_wRgHFy",
+        "text_block_Yncpkd",
+        "text_block_pQHRUQ"
+      ],
+      "settings": {
+        "title": "",
+        "enlarge_title": false,
+        "text_alignment": "center",
+        "url_style": "button_1",
+        "enable_custom_colors": false,
+        "color_title": "",
+        "color_text": "",
+        "color_bg": "",
+        "gradient_bg": ""
+      }
+    },
+    "collection_list_TTw3Tm": {
+      "type": "collection-list",
+      "custom_css": [],
+      "settings": {
+        "title": "Our Collection",
+        "enlarge_title": true,
+        "collection_list": [
+          "kids",
+          "decor-items",
+          "lifestyle",
+          "favourite-bundles",
+          "personalise-gifts"
+        ],
+        "grid": 5
+      }
+    },
+    "collection-list": {
+      "type": "collection-list",
+      "settings": {
+        "title": "Age-Specific Kids Collection",
+        "enlarge_title": false,
+        "collection_list": [
+          "i-am-new-upto-2-years",
+          "play-safe-2-to-4-years-1",
+          "think-again-4-to-6-years-by-age-group",
+          "im-genius-6-years"
+        ],
+        "grid": 4
+      }
+    },
+    "featured-collection": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Play and Learn",
+        "enlarge_title": false,
+        "link_text": "Shop now",
+        "collection": "kids",
+        "show_vendor": false,
+        "enable_carousel": false,
+        "grid": 5,
+        "row_count": 2,
+        "grid_mobile": "2"
+      }
+    },
+    "featured_collection_g7KLGy": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Home Decor collection",
+        "enlarge_title": false,
+        "link_text": "Shop now",
+        "collection": "home-decor",
+        "show_vendor": false,
+        "enable_carousel": false,
+        "grid": 5,
+        "row_count": 2,
+        "grid_mobile": "2"
+      }
+    },
+    "featured_collection_bhyEfQ": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Life Style Collection",
+        "enlarge_title": false,
+        "link_text": "Shop now",
+        "collection": "lifestyle",
+        "show_vendor": false,
+        "enable_carousel": false,
+        "grid": 5,
+        "row_count": 2,
+        "grid_mobile": "2"
+      }
+    },
+    "featured_collection_FTC6hh": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Gift Packs",
+        "enlarge_title": false,
+        "link_text": "Shop now",
+        "collection": "favourite-bundles",
+        "show_vendor": false,
+        "enable_carousel": false,
+        "grid": 5,
+        "row_count": 2,
+        "grid_mobile": "2"
+      }
+    },
+    "featured_collection_LN4XbQ": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Personalise Packs",
+        "enlarge_title": false,
+        "link_text": "Shop now",
+        "collection": "personalise-gifts",
+        "show_vendor": false,
+        "enable_carousel": false,
+        "grid": 5,
+        "row_count": 1,
+        "grid_mobile": "2"
+      }
+    },
+    "rich-text": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Rich text",
+        "text": "<p>Use this section to share information about your brand with your customers.</p><p>Describe a product, share announcements, or welcome customers to your store.</p>",
+        "button_label": "",
+        "button_link": "",
+        "url_style": "button_1",
+        "enlarge_title": false,
+        "enlarge_text": false,
+        "full_width": false,
+        "color_title": "#333333",
+        "color_text": "#333333",
+        "color_bg": "#ecf1f2",
+        "gradient_bg": ""
+      }
+    },
+    "standout-collection": {
+      "type": "standout-collection",
+      "disabled": true,
+      "settings": {
+        "collection": "",
+        "color_text": "#333333",
+        "color_bg": "#dae4e6",
+        "gradient_bg": "",
+        "layout": "left",
+        "show_vendor": false,
+        "color_overlay_bg": "#ffffff",
+        "overlay_opacity": 80,
+        "color_overlay_text": "#333333",
+        "overlay_url_text": "Shop now",
+        "url_style": "button_1",
+        "enlarge_title": false,
+        "overlay_position_y": 70,
+        "color_label_background": "#ffffff",
+        "color_label_text": "#333333",
+        "product_id": "",
+        "show_chevron": true,
+        "chevron_position": "right",
+        "label_position_x": 10,
+        "label_position_y": 30
+      }
+    },
+    "multi-column": {
+      "type": "multi-column",
+      "blocks": {
+        "column-0": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_width": 100,
+            "enable_icon": false,
+            "icon": "award",
+            "icon_size": 48,
+            "icon_color": "",
+            "title": "Add a title or tagline",
+            "text": "<p>Share blog posts, products, or promotions with your customers. Use this text to describe products, share details on availability and style, or as a space to display recent reviews or FAQs.</p>",
+            "button_label": "",
+            "button_link": "",
+            "enlarge_title": false,
+            "enlarge_text": false
+          }
+        },
+        "column-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_width": 100,
+            "enable_icon": false,
+            "icon": "award",
+            "icon_size": 48,
+            "icon_color": "",
+            "title": "Add a title or tagline",
+            "text": "<p>Share blog posts, products, or promotions with your customers. Use this text to describe products, share details on availability and style, or as a space to display recent reviews or FAQs.</p>",
+            "button_label": "",
+            "button_link": "",
+            "enlarge_title": false,
+            "enlarge_text": false
+          }
+        },
+        "column-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_width": 100,
+            "enable_icon": false,
+            "icon": "award",
+            "icon_size": 48,
+            "icon_color": "",
+            "title": "Add a title or tagline",
+            "text": "<p>Share blog posts, products, or promotions with your customers. Use this text to describe products, share details on availability and style, or as a space to display recent reviews or FAQs.</p>",
+            "button_label": "",
+            "button_link": "",
+            "enlarge_title": false,
+            "enlarge_text": false
+          }
+        }
+      },
+      "block_order": [
+        "column-0",
+        "column-1",
+        "column-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "What Our Customers are saying",
+        "enlarge_title": false,
+        "text_alignment": "center",
+        "url_style": "button_1",
+        "enable_custom_colors": false,
+        "color_title": "",
+        "color_text": "",
+        "color_bg": "",
+        "gradient_bg": ""
+      }
+    },
+    "image-with-text": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "image_link": "",
+        "image_size": "30",
+        "image_position": "left",
+        "title": "Image with text",
+        "text": "<p>Advertise a sale! Or tell your shoppers something about yourself.</p>",
+        "button_label": "",
+        "button_link": "",
+        "url_style": "button_1",
+        "enlarge_title": false,
+        "enlarge_text": false,
+        "text_alignment": "center",
+        "color_text": "#333333",
+        "color_bg": "#dae4e6",
+        "gradient_bg": ""
+      }
+    },
+    "featured-blog": {
+      "type": "featured-blog",
+      "disabled": true,
+      "settings": {
+        "title": "Blog posts",
+        "description": "Short description of your blog",
+        "color_overlay_bg": "#ffffff",
+        "overlay_opacity": 80,
+        "color_overlay_text": "#333333",
+        "show_view_all": true,
+        "overlay_url_style": "button_1",
+        "enlarge_title": false,
+        "enlarge_text": false,
+        "overlay_position_y": 70,
+        "blog": "news",
+        "post_limit": 3,
+        "show_author": false,
+        "show_date": true,
+        "show_tags": true,
+        "show_featured_products": true
+      }
+    },
+    "testimonials_QTbjmU": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_TACGRR": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "testimonial": "<p>We couldn't be more pleased, the products and services are absolutely fantastic!</p>",
+            "author": ""
+          }
+        },
+        "testimonial_3Urfqa": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "testimonial": "<p>We couldn't be more pleased, the products and services are absolutely fantastic!</p>",
+            "author": ""
+          }
+        },
+        "testimonial_UPXWmX": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "testimonial": "<p>We couldn't be more pleased, the products and services are absolutely fantastic!</p>",
+            "author": ""
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_TACGRR",
+        "testimonial_3Urfqa",
+        "testimonial_UPXWmX"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Testimonials",
+        "color_title": "#333333",
+        "color_text": "#333333",
+        "color_bg": "#ecf1f2",
+        "gradient_bg": "",
+        "color_star": "#ffdd00",
+        "enlarge_title": false,
+        "enlarge_text": false,
+        "autoplay": true,
+        "autoplay_speed": 6,
+        "circle_images": false
+      }
+    },
+    "1711558453ee118af3": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_69xPTj": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "Latest Happening",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_69xPTj"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "slideshow",
+    "multi_column_JEXDNY",
+    "collection_list_TTw3Tm",
+    "collection-list",
+    "featured-collection",
+    "featured_collection_g7KLGy",
+    "featured_collection_bhyEfQ",
+    "featured_collection_FTC6hh",
+    "featured_collection_LN4XbQ",
+    "rich-text",
+    "standout-collection",
+    "multi-column",
+    "image-with-text",
+    "featured-blog",
+    "testimonials_QTbjmU",
+    "1711558453ee118af3"
+  ]
+}

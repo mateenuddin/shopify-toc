@@ -1,0 +1,31 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "aside",
+  "name": "Overlay group",
+  "sections": {
+    "popup": {
+      "type": "popup",
+      "settings": {
+        "mode": "enabled",
+        "popup_delay_seconds": 5,
+        "popup_dismiss_for_days": 30,
+        "position": "bottom-right",
+        "title": "Preserve Heritage – Join Us!",
+        "text": "<p>Unlock cultural wonders by signing up. Be a heritage guardian and connect with our rich traditions. Join now!</p>",
+        "show_newsletter": true,
+        "show_social_icons": true
+      }
+    }
+  },
+  "order": [
+    "popup"
+  ]
+}
